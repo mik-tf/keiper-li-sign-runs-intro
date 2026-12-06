@@ -1,15 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "How long can the curve of the Li coefficients keep bending the same way? Introductory text to Sign runs and the density of sign changes of Keiper-Li second differences"
-abstract: "An introduction, without needing equations, to how long the second differences of the Li coefficients can keep one sign: the reader will understand what the paper proves, why every new result depends on the Riemann hypothesis, and where a further independence hypothesis enters. Version 1.0.3 corrects six statements of version 1.0.2."
+abstract: "An introduction, without needing equations, to how long the second differences of the Li coefficients can keep one sign: the reader will understand what the paper proves, why every new result depends on the Riemann hypothesis, and where a further independence hypothesis enters. Version 1.0.4 corrects one statement of version 1.0.3: the date of the paper's version 1.2.3."
 type: generic
 authors:
   - family-names: Perreault
     given-names: Michaël
     orcid: "https://orcid.org/0009-0003-0017-7658"
     affiliation: "Independent researcher"
-version: "1.0.3"
-date-released: "2026-12-05"
+version: "1.0.4"
+date-released: "2026-12-06"
 doi: "10.5281/zenodo.24577218"
 repository-code: "https://github.com/mik-tf/keiper-li-sign-runs-intro"
 license: CC-BY-4.0

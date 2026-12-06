@@ -1,8 +1,8 @@
 ---
 title: 'How long can the curve of the Li coefficients keep bending the same way? `\\[1.2ex]\large\itshape`{=latex} Introductory text to Sign runs and the density of sign changes of Keiper-Li second differences'
-description: "An introduction, without needing equations, to how long the second differences of the Li coefficients can keep one sign: the reader will understand what the paper proves, why every new result depends on the Riemann hypothesis, and where a further independence hypothesis enters. Version 1.0.3 corrects six statements of version 1.0.2."
+description: "An introduction, without needing equations, to how long the second differences of the Li coefficients can keep one sign: the reader will understand what the paper proves, why every new result depends on the Riemann hypothesis, and where a further independence hypothesis enters. Version 1.0.4 corrects one statement of version 1.0.3: the date of the paper's version 1.2.3."
 author: "Michaël Perreault"
-date: "2026-12-05"
+date: "2026-12-06"
 format: "article"
 toc: false
 header_footer_policy: "all"
@@ -20,15 +20,17 @@ One caution comes first, and it matters more here than usual. **Every new result
 
 > **Status as of 2 December 2026:** on 20 November 2026 Alpöge announced a proof of the Riemann hypothesis, together with a Lean 4 formalization. The Lean FRO and Mathlib Initiative report that the formal proof was checked by the Lean kernel and by independent third-party checkers, and Rubinstein reports that all modules compile, that the five main theorems use only the three standard axioms, and that the independent kernel nanoda found no error (21 November 2026), so, according to these two reports, RH is machine-checked. It is not yet refereed: as of 2 December 2026 the announcement has not been peer reviewed; a working draft by Rubinstein reduces the main inequality to numbered hypotheses that it does not prove, and a written proof of RH, following Alpöge's construction and claiming to be complete, not refereed, was posted on 27 November [[Liu26]](https://arxiv.org/abs/2611.38136), which the author of the paper has not checked. Subject to Alpöge's proof, Theorems A and B hold without assuming RH. Theorems C, D and D$'$ still need LI$_\theta(700)$ and LI$_\theta(1400)$, LI$_\theta$, and LI$_\theta(100)$ respectively, which the result does not supply. This note says neither that RH is open nor that it is proved.
 
-# Correction (v1.0.3) {#correction}
+# Correction (v1.0.4) {#correction}
 
-Version 1.0.2 made six statements that were not correct, and this version corrects them.
+This version corrects one statement of version 1.0.3. Version 1.0.3 said, in the third item below, that the paper's version 1.2.3 is dated 2 December 2026. That version of the paper was released on 3 December 2026, and the paper's version 1.2.4 corrects the date in its own version history. No result of the paper changes.
 
-First, it presented the lengths from 312 to 621 (under RH) and from 476 to 621 (under RH and the independence hypothesis) as the open ranges, without saying that a later paper by the same author [[Per26b]](https://doi.org/10.5281/zenodo.24517615) had already lowered the upper end of both ranges, to 593 and now to 592, under RH. The text gave 312 to 621 as where the longest runs lie, and Figure 2 and its caption marked 476 to 621 as open. The paper made the same statement and withdraws it in its version 1.2.3. This text now says that the paper leaves the range from 312 to 621 open and that the later paper lowers its upper end to 592, and Figure 2 is redrawn with the open range from 476 to 592.
+**Correction (v1.0.3).** Version 1.0.3 corrected six statements of version 1.0.2.
+
+First, version 1.0.2 presented the lengths from 312 to 621 (under RH) and from 476 to 621 (under RH and the independence hypothesis) as the open ranges, without saying that a later paper by the same author [[Per26b]](https://doi.org/10.5281/zenodo.24517615) had already lowered the upper end of both ranges, to 593 and now to 592, under RH. The text gave 312 to 621 as where the longest runs lie, and Figure 2 and its caption marked 476 to 621 as open. The paper made the same statement and withdraws it in its version 1.2.3. This text now says that the paper leaves the range from 312 to 621 open and that the later paper lowers its upper end to 592, and Figure 2 is redrawn with the open range from 476 to 592.
 
 Second, version 1.0.2 described the independence hypothesis as a statement about the angles of the waves alone. In the paper the hypothesis is about those angles together with the number $\pi$, and this text now says so.
 
-Third, the status note of version 1.0.2, dated 27 November 2026, said that no complete human-readable proof had been published, although a written proof that claims to be complete, not refereed, was posted that day. The status note now follows the remark in the paper's version 1.2.3, dated 2 December 2026.
+Third, the status note of version 1.0.2, dated 27 November 2026, said that no complete human-readable proof had been published, although a written proof that claims to be complete, not refereed, was posted that day. The status note now follows the remark in the paper's version 1.2.3 (3 December 2026).
 
 Fourth, version 1.0.2 said that zeros higher up the line give faster waves, and it called the wave of the first zero the slowest. That is the wrong way round. Each wave turns by a fixed angle at every step, and the angle is smaller for a higher zero. So higher zeros give slower waves, and the wave of the first zero is the fastest. This text now says so.
 

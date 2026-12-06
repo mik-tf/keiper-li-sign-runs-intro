@@ -9,7 +9,7 @@
       "affiliation": "Independent researcher"
     }
   ],
-  "description": "<p>A plain-language introduction to a research paper on sign runs, and the density of sign changes, of the Keiper-Li second differences. The paper has the proofs; this note has the idea, and it says what the paper does and does not claim. Version 1.0.3 corrects six statements of version 1.0.2.</p>",
+  "description": "<p>A plain-language introduction to a research paper on sign runs, and the density of sign changes, of the Keiper-Li second differences. The paper has the proofs; this note has the idea, and it says what the paper does and does not claim. Version 1.0.4 corrects one statement of version 1.0.3: the date of the paper's version 1.2.3.</p>",
   "keywords": [
     "Keiper-Li coefficients",
     "Riemann hypothesis",
@@ -17,7 +17,7 @@
     "density of sign changes"
   ],
   "license": "cc-by-4.0",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.24486137",
