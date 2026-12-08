@@ -10,4 +10,4 @@ Source: [intro.md](intro.md). PDF: [how-long-can-the-curve-of-the-li-coefficient
 
 ## Cite as
 
-Perreault, M. How long can the curve of the Li coefficients keep bending the same way? Introductory text to Sign runs and the density of sign changes of Keiper-Li second differences, version 1.0.4. https://github.com/mik-tf/keiper-li-sign-runs-intro (DOI: [10.5281/zenodo.24577218](https://doi.org/10.5281/zenodo.24577218) (all versions; v1.0 is [10.5281/zenodo.24577219](https://doi.org/10.5281/zenodo.24577219))). See [CITATION.cff](CITATION.cff).
+Perreault, M. How long can the curve of the Li coefficients keep bending the same way? Introductory text to Sign runs and the density of sign changes of Keiper-Li second differences, version 1.0.5. https://github.com/mik-tf/keiper-li-sign-runs-intro (DOI: [10.5281/zenodo.24577218](https://doi.org/10.5281/zenodo.24577218) (all versions; v1.0 is [10.5281/zenodo.24577219](https://doi.org/10.5281/zenodo.24577219))). See [CITATION.cff](CITATION.cff).
